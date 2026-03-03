@@ -1,3 +1,6 @@
-public class cliente {
+class Cliente {
+
+    String nome;
+    String cpf;
     
 }
